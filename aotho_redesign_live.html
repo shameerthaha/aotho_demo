@@ -1,0 +1,2106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sanctuary">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AOTHO — Guided Grief Healing, Binaural Sound Alchemy &amp; Flow State App</title>
+  <meta name="description" content="AOTHO (Alchemy of the Highest Order) is a human-authored guided self-development app combining binaural sound frequencies, grief and trauma transformation, executive flow state protocols, and end-to-end encrypted journaling." />
+  <link rel="canonical" href="https://www.aotho.com/" />
+
+  <!-- Open Graph / Social Discovery -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="AOTHO — One Complete Life Map for Inner Transformation" />
+  <meta property="og:description" content="Process grief, reframe emotional blocks, access high-stakes flow states, and journal with zero-knowledge encryption. Available on iPhone, iPad, and Android." />
+  <meta property="og:url" content="https://www.aotho.com/" />
+
+  <!-- AEO & Technical SEO: Unified Entity Graph (JSON-LD) -->
+  <script id="aotho-schema-graph" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.aotho.com/#organization",
+        "name": "AOTHO",
+        "alternateName": "Alchemy of the Highest Order",
+        "legalName": "AOTHO L.L.C-FZ",
+        "url": "https://www.aotho.com/",
+        "email": "info@aotho.com",
+        "founder": { "@id": "https://www.aotho.com/#founder" },
+        "sameAs": [
+          "https://apps.apple.com/us/app/aotho/id6758687071",
+          "https://play.google.com/store/apps/details?id=com.aotho"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.aotho.com/#founder",
+        "name": "Maria Barnard",
+        "jobTitle": "Founder & Author",
+        "worksFor": { "@id": "https://www.aotho.com/#organization" },
+        "description": "Former London financial analyst, accredited Reiki Master, and sound frequency practitioner with 30 years of contemplative study across global retreats and grief transformation."
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://www.aotho.com/#app",
+        "name": "AOTHO",
+        "operatingSystem": "iOS 15.0+, iPadOS 15.0+, Android",
+        "applicationCategory": "HealthApplication",
+        "applicationSubCategory": "Guided Self-Development & Sound Healing",
+        "downloadUrl": "https://apps.apple.com/us/app/aotho/id6758687071",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.aotho",
+        "featureList": [
+          "Binaural sound frequency and guided hypnosis journeys",
+          "Structured grief processing and emotional release pathways",
+          "Trauma pattern reframing and nervous system regulation",
+          "Executive flow-state preparation for boardrooms and interviews",
+          "Zero-data-collection, end-to-end encrypted personal photo and text journal"
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "5.0",
+          "ratingCount": "1",
+          "bestRating": "5"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "AOTHO Free Tier",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "AOTHO Pro Monthly",
+            "price": "29.00",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "AOTHO Pro Yearly",
+            "price": "249.99",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.aotho.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is the AOTHO app and how does it work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AOTHO (Alchemy of the Highest Order) is a guided self-development app available on iPhone, iPad, and Android. It combines human-authored cinematic video lessons, binaural sound frequencies, guided visualizations, and end-to-end encrypted journaling to help users navigate grief, emotional blocks, burnout, and high-stakes performance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my personal journal private and encrypted on AOTHO?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. AOTHO uses end-to-end encryption for all personal journal entries, reflections, and uploaded photos, and declares zero user data collection in its Apple App Store privacy manifest."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does AOTHO cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "AOTHO is free to download with foundational guided sessions. Full access to the complete library is available via AOTHO Pro at $29.00 per month or $249.99 per year ($20.83/month equivalent, saving 28%)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does AOTHO use AI-generated therapy scripts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every teaching, meditation, and audio script inside AOTHO is human-authored by founder Maria Barnard. Adaptive AI is used strictly to personalize navigation and interactive pacing across your Life Map."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       AOTHO DESIGN SYSTEM — Warm Mineral Sanctuary & Nocturnal Cymatic Cinema
+       Zero purple/violet, zero gradient text, zero grid meshes, tactile grain.
+       ========================================================================== */
+    :root,
+    [data-theme="sanctuary"] {
+      --bg-primary: hsl(38, 30%, 95%);        /* Warm Travertine #F6F2EA */
+      --bg-elevated: hsl(38, 33%, 98%);       /* Alabaster Card #FCFBF8 */
+      --bg-subtle: hsl(36, 22%, 90%);         /* Limestone Inset #ECE6DB */
+      --bg-contrast: hsl(28, 14%, 10%);       /* Espresso Anchor #1D1916 */
+      --text-contrast: hsl(38, 30%, 95%);
+
+      --text-primary: hsl(28, 16%, 10%);      /* Deep Warm Ink #1E1915 */
+      --text-secondary: hsl(28, 10%, 34%);    /* Warm Umber #5F564E */
+      --text-muted: hsl(28, 8%, 48%);         /* Muted Clay #847A70 */
+
+      --accent-gold: hsl(35, 56%, 43%);       /* Burnished Bronze #AB7430 */
+      --accent-gold-soft: hsla(35, 56%, 43%, 0.12);
+      --accent-sage: hsl(146, 22%, 34%);      /* Grounded Olive Sage #436A53 */
+      --accent-terracotta: hsl(16, 48%, 46%); /* Warm Terra #AE573D */
+
+      --border-hairline: hsla(28, 16%, 12%, 0.11);
+      --border-strong: hsla(28, 16%, 12%, 0.22);
+      --shadow-soft: 0 18px 44px -16px hsla(28, 24%, 12%, 0.08);
+      --cymatic-ring: 171, 116, 48;
+      --cymatic-bg-glow: hsla(36, 62%, 56%, 0.12);
+    }
+
+    [data-theme="nocturnal"] {
+      --bg-primary: hsl(26, 14%, 7%);         /* Warm Obsidian #14110F */
+      --bg-elevated: hsl(26, 12%, 11%);       /* Smoked Basalt #1F1B18 */
+      --bg-subtle: hsl(26, 11%, 15%);         /* Warm Slate #2A2521 */
+      --bg-contrast: hsl(38, 32%, 93%);       /* Warm Ivory CTA #F3EDE2 */
+      --text-contrast: hsl(26, 16%, 8%);
+
+      --text-primary: hsl(38, 28%, 93%);      /* Warm Alabaster #F3EEE5 */
+      --text-secondary: hsl(34, 14%, 71%);    /* Warm Sand #BFB5A8 */
+      --text-muted: hsl(32, 9%, 54%);         /* Muted Stone #93897E */
+
+      --accent-gold: hsl(37, 62%, 58%);       /* Liquid Amber #D69E53 */
+      --accent-gold-soft: hsla(37, 62%, 58%, 0.14);
+      --accent-sage: hsl(146, 28%, 56%);
+      --accent-terracotta: hsl(18, 58%, 62%);
+
+      --border-hairline: hsla(38, 28%, 90%, 0.11);
+      --border-strong: hsla(38, 28%, 90%, 0.24);
+      --shadow-soft: 0 22px 50px -18px hsla(0, 0%, 0%, 0.55);
+      --cymatic-ring: 214, 158, 83;
+      --cymatic-bg-glow: hsla(37, 65%, 52%, 0.14);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.35s ease, color 0.35s ease;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Tactile Mineral Grain Surface Overlay */
+    .grain-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 999;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+    }
+
+    /* Editorial Serif Display Typography */
+    .serif {
+      font-family: "Iowan Old Style", "Palatino Linotype", "URW Palladio L", P052, Georgia, serif;
+      font-weight: 400;
+      letter-spacing: -0.028em;
+      line-height: 1.08;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ==========================================================================
+       STRATEGY X-RAY INSPECTOR BAR & ANNOTATIONS
+       ========================================================================== */
+    .strategy-bar {
+      background: var(--bg-contrast);
+      color: var(--text-contrast);
+      font-size: 0.78rem;
+      padding: 0.55rem 1rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .strategy-bar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .strategy-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .chip-toggle {
+      appearance: none;
+      border: 1px solid rgba(255,255,255,0.22);
+      background: transparent;
+      color: inherit;
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    [data-theme="nocturnal"] .chip-toggle {
+      border-color: rgba(20,17,15,0.25);
+    }
+
+    .chip-toggle[aria-pressed="true"] {
+      background: var(--accent-gold);
+      color: #fff;
+      border-color: var(--accent-gold);
+    }
+
+    .xray-note {
+      display: none;
+      margin: 0.75rem 0;
+      padding: 0.65rem 0.9rem;
+      background: var(--accent-gold-soft);
+      border-left: 2px solid var(--accent-gold);
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--text-primary);
+      border-radius: 0 6px 6px 0;
+    }
+
+    body.xray-active .xray-note {
+      display: block;
+    }
+
+    .xray-tag {
+      display: inline-block;
+      font-weight: 700;
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-gold);
+      margin-right: 0.45rem;
+    }
+
+    /* ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg-primary) 88%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 4.25rem;
+      gap: 1rem;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: baseline;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text-primary);
+    }
+
+    .brand-wordmark {
+      font-size: 1.45rem;
+      letter-spacing: 0.14em;
+      font-weight: 400;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      display: none;
+    }
+
+    @media (min-width: 900px) {
+      .brand-sub { display: inline; }
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    @media (min-width: 820px) {
+      .nav-links { display: flex; }
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid transparent;
+      border-radius: 6px;
+      padding: 0.68rem 1.2rem;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      transition: transform 0.18s ease, opacity 0.18s ease, background-color 0.2s ease, border-color 0.2s ease;
+      line-height: 1.2;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--bg-contrast);
+      color: var(--text-contrast);
+    }
+
+    .btn-primary:hover {
+      opacity: 0.9;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-subtle);
+    }
+
+    .btn-sm {
+      padding: 0.5rem 0.95rem;
+      font-size: 0.82rem;
+    }
+
+    /* ==========================================================================
+       HERO SECTION — Editorial Clarity + Live Cymatic Binaural Player
+       ========================================================================== */
+    .hero {
+      padding: 3.5rem 0 4.5rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    @media (min-width: 920px) {
+      .hero {
+        padding: 5rem 0 5.5rem;
+      }
+      .hero-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .eyebrow-meta {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-gold);
+      font-weight: 600;
+      margin: 0 0 1rem 0;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.35rem, 5vw, 4rem);
+      margin: 0 0 1.25rem 0;
+      color: var(--text-primary);
+    }
+
+    .hero-lead {
+      font-size: clamp(1.02rem, 1.4vw, 1.16rem);
+      color: var(--text-secondary);
+      max-width: 56ch;
+      margin: 0 0 1.85rem 0;
+      line-height: 1.65;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .trust-item span {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.35;
+      display: block;
+      margin-top: 0.15rem;
+    }
+
+    /* Cymatic Interactive Acoustic Stage */
+    .cymatic-stage {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+    }
+
+    .cymatic-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .cymatic-canvas-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      max-height: 340px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, var(--cymatic-bg-glow) 0%, transparent 70%);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    #cymatic-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: crosshair;
+    }
+
+    .audio-center-btn {
+      position: absolute;
+      width: 3.6rem;
+      height: 3.6rem;
+      border-radius: 50%;
+      border: 1px solid var(--border-strong);
+      background: color-mix(in srgb, var(--bg-elevated) 90%, transparent);
+      backdrop-filter: blur(8px);
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    }
+
+    .audio-center-btn:hover {
+      transform: scale(1.06);
+      background: var(--accent-gold);
+      color: #fff;
+      border-color: var(--accent-gold);
+    }
+
+    .freq-selector {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .freq-btn {
+      appearance: none;
+      text-align: left;
+      padding: 0.6rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-primary);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .freq-btn:hover {
+      border-color: var(--border-strong);
+    }
+
+    .freq-btn[aria-selected="true"] {
+      background: var(--accent-gold-soft);
+      border-color: var(--accent-gold);
+      color: var(--text-primary);
+    }
+
+    .freq-btn strong {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .freq-btn small {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      margin-top: 0.1rem;
+    }
+
+    .audio-status-bar {
+      margin-top: 0.85rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       SECTION COMMONS
+       ========================================================================== */
+    .section {
+      padding: 4.5rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .section-subtle {
+      background: var(--bg-subtle);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 2.75rem;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.85rem, 3.4vw, 2.75rem);
+      margin: 0.35rem 0 0.85rem 0;
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+    }
+
+    /* ==========================================================================
+       INTERACTIVE WEB-TO-APP "LIFE MAP" DIAGNOSTIC FUNNEL (CRO ENGINE)
+       ========================================================================== */
+    .lifemap-builder {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: 12px;
+      padding: 1.75rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    @media (min-width: 900px) {
+      .lifemap-builder {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 2.5rem;
+        gap: 3rem;
+      }
+    }
+
+    .step-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .step-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .step-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.6rem;
+    }
+
+    .option-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .option-pill {
+      appearance: none;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-primary);
+      color: var(--text-secondary);
+      padding: 0.55rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .option-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--text-primary);
+    }
+
+    .option-pill.active {
+      background: var(--bg-contrast);
+      color: var(--text-contrast);
+      border-color: var(--bg-contrast);
+    }
+
+    .prescription-panel {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-hairline);
+      border-radius: 8px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .prescription-title {
+      font-size: 1.45rem;
+      margin: 0.25rem 0 0.65rem 0;
+    }
+
+    .protocol-timeline {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.5rem 0;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .protocol-timeline li {
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+    }
+
+    .protocol-day {
+      font-weight: 600;
+      color: var(--accent-gold);
+      white-space: nowrap;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding-top: 0.15rem;
+    }
+
+    /* ==========================================================================
+       FOUR PILLARS EDITORIAL ARCHITECTURE (SEO SILO PREVIEW)
+       ========================================================================== */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 720px) {
+      .pillars-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .pillar-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .pillar-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .pillar-num {
+      font-size: 0.75rem;
+      color: var(--accent-gold);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    .pillar-card h3 {
+      font-size: 1.45rem;
+      margin: 0.5rem 0 0.65rem 0;
+    }
+
+    .pillar-card p {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      margin: 0 0 1.25rem 0;
+    }
+
+    .pillar-meta {
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       ZERO-KNOWLEDGE ENCRYPTED JOURNAL INTERACTIVE PROOF
+       ========================================================================== */
+    .vault-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    @media (min-width: 880px) {
+      .vault-split {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .vault-demo {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .vault-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      padding-bottom: 0.85rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .vault-textarea {
+      width: 100%;
+      min-height: 96px;
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      padding: 0.85rem;
+      font-family: inherit;
+      font-size: 0.92rem;
+      resize: vertical;
+      line-height: 1.5;
+    }
+
+    .vault-textarea:focus {
+      outline: 1px solid var(--accent-gold);
+      border-color: var(--accent-gold);
+    }
+
+    .cipher-readout {
+      margin-top: 0.9rem;
+      padding: 0.85rem;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      word-break: break-all;
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       FOUNDER E-E-A-T & CLINICAL INTEGRITY SECTION (MARIA BARNARD)
+       ========================================================================== */
+    .founder-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    @media (min-width: 880px) {
+      .founder-grid {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .founder-portrait-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    .founder-monogram {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 50%;
+      border: 1px solid var(--accent-gold);
+      background: var(--accent-gold-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      color: var(--accent-gold);
+      margin-bottom: 1.25rem;
+    }
+
+    .credential-list {
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0 0 0;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .credential-list li {
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .founder-quote {
+      font-size: clamp(1.3rem, 2.2vw, 1.75rem);
+      line-height: 1.35;
+      margin: 0 0 1.25rem 0;
+      color: var(--text-primary);
+    }
+
+    .ymyl-box {
+      margin-top: 1.5rem;
+      padding: 1rem 1.15rem;
+      border: 1px solid var(--border-hairline);
+      border-radius: 8px;
+      background: var(--bg-elevated);
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       TRANSPARENT PRICING & VALUE ANCHOR
+       ========================================================================== */
+    .billing-switch-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.3rem;
+      border-radius: 8px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      margin-top: 1.25rem;
+    }
+
+    .billing-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text-secondary);
+      padding: 0.5rem 0.95rem;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .billing-btn.active {
+      background: var(--bg-contrast);
+      color: var(--text-contrast);
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    @media (min-width: 860px) {
+      .pricing-grid {
+        grid-template-columns: 0.9fr 1.1fr;
+        align-items: stretch;
+      }
+    }
+
+    .price-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: 12px;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .price-card.featured {
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .price-figure {
+      font-size: 2.75rem;
+      line-height: 1;
+      margin: 0.75rem 0 0.35rem 0;
+    }
+
+    .feature-checks {
+      list-style: none;
+      padding: 0;
+      margin: 1.25rem 0 1.75rem 0;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .feature-checks li {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       AEO DIRECT ANSWER MATRIX & FAQ
+       ========================================================================== */
+    .comparison-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      background: var(--bg-elevated);
+      margin-bottom: 3rem;
+    }
+
+    table.aeo-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 620px;
+      font-size: 0.86rem;
+    }
+
+    .aeo-table th,
+    .aeo-table td {
+      text-align: left;
+      padding: 0.9rem 1.1rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .aeo-table th {
+      font-weight: 600;
+      color: var(--text-primary);
+      background: var(--bg-subtle);
+    }
+
+    .aeo-table td {
+      color: var(--text-secondary);
+    }
+
+    .aeo-table td.highlight-col,
+    .aeo-table th.highlight-col {
+      color: var(--text-primary);
+      font-weight: 600;
+      background: var(--accent-gold-soft);
+    }
+
+    .faq-list {
+      max-width: 820px;
+    }
+
+    details.faq-item {
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 1.1rem 0;
+    }
+
+    details.faq-item summary {
+      font-size: 1.05rem;
+      font-weight: 500;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      color: var(--text-primary);
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item p {
+      margin: 0.75rem 0 0 0;
+      color: var(--text-secondary);
+      font-size: 0.93rem;
+      line-height: 1.65;
+      max-width: 68ch;
+    }
+
+    /* ==========================================================================
+       MODAL — DESKTOP SMART QR & MULTI-PLATFORM INSTALL
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(12, 10, 8, 0.65);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      z-index: 200;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--bg-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      max-width: 460px;
+      width: 100%;
+      padding: 2rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .qr-box {
+      width: 136px;
+      height: 136px;
+      margin: 1.25rem auto;
+      padding: 0.65rem;
+      background: #fff;
+      border-radius: 8px;
+      border: 1px solid var(--border-hairline);
+    }
+
+    .site-footer {
+      padding: 3.5rem 0;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+  </style>
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Interactive Design & Strategy Inspector Bar -->
+  <aside class="strategy-bar" aria-label="Redesign Prototype Controls">
+    <div class="strategy-bar-inner">
+      <span><strong>AOTHO.com Redesign Prototype</strong> · Interactive UX + SEO / AEO / CRO Architecture</span>
+      <div class="strategy-controls">
+        <button id="theme-sanctuary-btn" class="chip-toggle" type="button" aria-pressed="true">
+          Sanctuary Light
+        </button>
+        <button id="theme-nocturnal-btn" class="chip-toggle" type="button" aria-pressed="false">
+          Nocturnal Cinema
+        </button>
+        <button id="xray-toggle-btn" class="chip-toggle" type="button" aria-pressed="false">
+          Inspect SEO / AEO / CRO Layer
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Sticky Editorial Header -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="#top" class="brand-lockup" id="nav-logo">
+        <span class="serif brand-wordmark">AOTHO</span>
+        <span class="brand-sub">Alchemy of the Highest Order</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#life-map" id="nav-lifemap">Build Your Map</a>
+        <a href="#modalities" id="nav-modalities">Modalities</a>
+        <a href="#privacy-vault" id="nav-privacy">Encrypted Journal</a>
+        <a href="#founder" id="nav-founder">Founder</a>
+        <a href="#pricing" id="nav-pricing">Membership</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="header-start-btn">
+          Start 7-Day Map
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ======================================================================
+         1. HERO SECTION — Search-Aligned H1 + Live Binaural Cymatic Player
+         ====================================================================== -->
+    <section class="hero">
+      <div class="container">
+        <div class="xray-note">
+          <span class="xray-tag">SEO + CRO Hero Fix</span>
+          Replaces the vague Squarespace H1 (<em>"The Complete Life Map For Transformation!"</em>) with high-intent semantic entities (<strong>Grief Healing, Sound Alchemy, Flow State, Encrypted Journaling</strong>) while letting cold visitors experience a <strong>real interactive binaural state shift</strong> before asking for an app install.
+        </div>
+
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow-meta">Human-Authored Guided Transformation · iPhone, iPad &amp; Android</p>
+            <h1 class="serif">One Complete Life Map for Grief, Clarity, and Peak Presence.</h1>
+            <p class="hero-lead">
+              AOTHO unites binaural sound frequencies, guided trauma and grief alchemy, high-stakes boardroom flow protocols, and zero-knowledge encrypted journaling into a single structured sanctuary—authored entirely by founder Maria Barnard.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#life-map" class="btn btn-primary" id="hero-primary-cta">
+                Personalize Your Life Map (30 sec)
+              </a>
+              <button type="button" class="btn btn-secondary" id="hero-download-cta">
+                Get the App · Free Download
+              </button>
+            </div>
+
+            <div class="trust-strip">
+              <div class="trust-item">
+                <strong>Zero Data Collected</strong>
+                <span>End-to-end encrypted private journals &amp; photos</span>
+              </div>
+              <div class="trust-item">
+                <strong>100% Human-Authored</strong>
+                <span>Written by Maria Barnard; adaptive pacing via AI</span>
+              </div>
+              <div class="trust-item">
+                <strong>4 Core Modalities</strong>
+                <span>Sound frequency, video hypnosis, flow &amp; grief work</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Cymatic Acoustic Synthesizer -->
+          <div class="cymatic-stage" aria-label="Interactive Binaural Frequency Preview">
+            <div class="cymatic-header">
+              <span>Interactive Acoustic Resonance</span>
+              <span id="active-hz-readout" class="tabular">432 Hz + 6 Hz Theta</span>
+            </div>
+
+            <div class="cymatic-canvas-wrap">
+              <canvas id="cymatic-canvas" width="420" height="420"></canvas>
+              <button
+                type="button"
+                id="audio-toggle-btn"
+                class="audio-center-btn"
+                aria-label="Play binaural sound sample"
+                title="Play / Pause Live Binaural Resonance"
+              >
+                <svg id="play-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v14l11-7-11-7z"/>
+                </svg>
+                <svg id="pause-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="display:none;" aria-hidden="true">
+                  <path d="M6 5h4v14H6V5zm8 0h4v14h-4V5z"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="freq-selector" role="tablist" aria-label="Select Emotional or Cognitive State">
+              <button type="button" class="freq-btn" role="tab" aria-selected="true" data-preset="grief" id="preset-grief">
+                <strong>Grief &amp; Acceptance</strong>
+                <small class="tabular">432 Hz · 6 Hz Theta</small>
+              </button>
+              <button type="button" class="freq-btn" role="tab" aria-selected="false" data-preset="flow" id="preset-flow">
+                <strong>Boardroom Flow</strong>
+                <small class="tabular">396 Hz · 40 Hz Gamma</small>
+              </button>
+              <button type="button" class="freq-btn" role="tab" aria-selected="false" data-preset="trauma" id="preset-trauma">
+                <strong>Trauma Grounding</strong>
+                <small class="tabular">528 Hz · 10 Hz Alpha</small>
+              </button>
+              <button type="button" class="freq-btn" role="tab" aria-selected="false" data-preset="rest" id="preset-rest">
+                <strong>Burnout Reset</strong>
+                <small class="tabular">174 Hz · 3.5 Hz Delta</small>
+              </button>
+            </div>
+
+            <div class="audio-status-bar">
+              <span id="audio-state-label">Tap play to audition real Web Audio binaural synthesis</span>
+              <span>Headphones recommended</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. INTERACTIVE WEB-TO-APP "LIFE MAP" DIAGNOSTIC (CRO ENGINE)
+         ====================================================================== -->
+    <section class="section section-subtle" id="life-map">
+      <div class="container">
+        <div class="xray-note">
+          <span class="xray-tag">CRO Web-to-App Engine</span>
+          2026 subscription app benchmarks show multi-step personalized web onboarding converts <strong>+37% higher</strong> than cold app-store redirects and retains <strong>+24% higher net revenue</strong> by routing annual Pro checkouts ($249.99/yr) through web Apple Pay / Stripe before deep-linking into iOS/Android.
+        </div>
+
+        <div class="section-header">
+          <p class="eyebrow-meta">Interactive Diagnostic</p>
+          <h2 class="serif">Where Are You Standing on Your Life Map?</h2>
+          <p>Select your current threshold, daily window, and preferred doorway to preview how AOTHO sequences your first 7 days.</p>
+        </div>
+
+        <div class="lifemap-builder">
+          <div>
+            <div class="step-group">
+              <span class="step-label">1. Primary life threshold you are navigating</span>
+              <div class="option-pills" id="threshold-options">
+                <button type="button" class="option-pill active" data-threshold="grief" id="opt-threshold-grief">Processing Grief &amp; Loss</button>
+                <button type="button" class="option-pill" data-threshold="flow" id="opt-threshold-flow">Executive &amp; Boardroom Presence</button>
+                <button type="button" class="option-pill" data-threshold="trauma" id="opt-threshold-trauma">Reframing Trauma Patterns</button>
+                <button type="button" class="option-pill" data-threshold="burnout" id="opt-threshold-burnout">Chronic Anxiety &amp; Burnout</button>
+              </div>
+            </div>
+
+            <div class="step-group">
+              <span class="step-label">2. Daily space you can realistically claim</span>
+              <div class="option-pills" id="duration-options">
+                <button type="button" class="option-pill" data-duration="7" id="opt-dur-7">7 min · Micro-Shift</button>
+                <button type="button" class="option-pill active" data-duration="15" id="opt-dur-15">15 min · Daily Ritual</button>
+                <button type="button" class="option-pill" data-duration="30" id="opt-dur-30">30 min · Deep Alchemy</button>
+              </div>
+            </div>
+
+            <div class="step-group">
+              <span class="step-label">3. Preferred starting modality</span>
+              <div class="option-pills" id="modality-options">
+                <button type="button" class="option-pill active" data-modality="audio" id="opt-mod-audio">Binaural Audio &amp; Hypnosis</button>
+                <button type="button" class="option-pill" data-modality="video" id="opt-mod-video">Cinematic Video Guidance</button>
+                <button type="button" class="option-pill" data-modality="journal" id="opt-mod-journal">Encrypted Shadow Journaling</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="prescription-panel" aria-live="polite">
+            <div>
+              <span class="eyebrow-meta" id="rx-eyebrow">Recommended 7-Day Pathway · 15 Min / Day</span>
+              <h3 class="serif prescription-title" id="rx-title">The Architecture of Acceptance</h3>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;" id="rx-desc">
+                A gentle, structured sequence moving weighted grief into felt connection, somatic steadiness, and private remembrance.
+              </p>
+
+              <ul class="protocol-timeline" id="rx-timeline">
+                <li>
+                  <span class="protocol-day">Days 1–2</span>
+                  <span id="rx-step-1">432 Hz Somatic Unloading &amp; Breath Anchoring</span>
+                </li>
+                <li>
+                  <span class="protocol-day">Days 3–5</span>
+                  <span id="rx-step-2">Guided Connection Visualization &amp; Grief Reframing</span>
+                </li>
+                <li>
+                  <span class="protocol-day">Days 6–7</span>
+                  <span id="rx-step-3">Encrypted Memory &amp; Photo Sanctuary Integration</span>
+                </li>
+              </ul>
+            </div>
+
+            <button type="button" class="btn btn-primary" id="unlock-map-btn" style="width: 100%;">
+              Send This 7-Day Map to My Phone
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. FOUR DEDICATED SEO TOPIC PILLARS
+         ====================================================================== -->
+    <section class="section" id="modalities">
+      <div class="container">
+        <div class="xray-note">
+          <span class="xray-tag">SEO Topic Architecture</span>
+          Current <code>aotho.com</code> collapses every feature onto one homepage with non-descriptive <em>"Learn more"</em> links. Structuring 4 dedicated semantic hubs unlocks non-branded organic search across grief support, nervous system regulation, executive visualization, and private journaling.
+        </div>
+
+        <div class="section-header">
+          <p class="eyebrow-meta">One Library, Not Scattered Fragments</p>
+          <h2 class="serif">Four Pillars of Grounded Alchemy</h2>
+          <p>Instead of juggling disconnected meditation timers, generic AI chat apps, and unencrypted notes, AOTHO connects every layer of inner work.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div>
+              <span class="pillar-num">Pillar I · /grief-processing</span>
+              <h3 class="serif">Grief Processing &amp; Continuing Bonds</h3>
+              <p>Born from founder Maria Barnard’s own sudden loss of her husband and father, these guided audio-visual journeys help transform the physical weight of grief into grounded connection and meaning at your own pace.</p>
+            </div>
+            <div class="pillar-meta">
+              <span>18 Guided Journeys · Theta Soundscapes</span>
+              <span>Audition Above ↑</span>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <div>
+              <span class="pillar-num">Pillar II · /trauma-transformation</span>
+              <h3 class="serif">Trauma Pattern Reframing</h3>
+              <p>Safely examine recurring emotional blocks and conditioned survival loops. Structured perspective shifts pair somatic calm with hypnosis and visualization so reflection never tips into overwhelm.</p>
+            </div>
+            <div class="pillar-meta">
+              <span>Structured Video + Audio · Self-Paced</span>
+              <span>Somatic Grounding</span>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <div>
+              <span class="pillar-num">Pillar III · /executive-flow-state</span>
+              <h3 class="serif">Boardroom Flow &amp; Focused Presence</h3>
+              <p>Designed by a former London analyst for high-consequence moments—boardroom presentations, negotiations, and interviews. Shift out of anticipatory cortisol into calm, articulate command in under 10 minutes.</p>
+            </div>
+            <div class="pillar-meta">
+              <span>7-Min Pre-Meeting Resets · Gamma Focus</span>
+              <span>Peak Performance</span>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <div>
+              <span class="pillar-num">Pillar IV · /win-the-game-of-life</span>
+              <h3 class="serif">Cinematic Perspective Architecture</h3>
+              <p>Move from passive reader to active protagonist. Step-by-step studio video teachings weave sound frequency, deep visualization, and practical agency into an interactive map for life transitions.</p>
+            </div>
+            <div class="pillar-meta">
+              <span>Studio Video Library · AI-Guided Pacing</span>
+              <span>iPhone, iPad &amp; Android</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. ZERO-KNOWLEDGE ENCRYPTED JOURNAL INTERACTIVE SANDBOX
+         ====================================================================== -->
+    <section class="section section-subtle" id="privacy-vault">
+      <div class="container">
+        <div class="xray-note">
+          <span class="xray-tag">AEO Differentiator + Trust Trigger</span>
+          Apple’s verified App Store listing shows <strong>"Data Not Collected"</strong> for AOTHO—a massive differentiator in mental wellness where most apps monetize behavioral telemetry. Making encryption tangible removes vulnerability friction.
+        </div>
+
+        <div class="vault-split">
+          <div>
+            <p class="eyebrow-meta">Privacy Architecture</p>
+            <h2 class="serif" style="font-size: clamp(1.85rem, 3.2vw, 2.6rem); margin: 0.35rem 0 1rem 0;">
+              Inner Work Requires an Unwatched Room.
+            </h2>
+            <p style="color: var(--text-secondary); margin: 0 0 1rem 0;">
+              You cannot write honestly about grief, resentment, fear, or ambition if you suspect an algorithm is harvesting your words for ad targeting or model training.
+            </p>
+            <p style="color: var(--text-secondary); margin: 0;">
+              Every AOTHO journal entry, voice reflection, and personal photograph is protected with <strong>end-to-end encryption</strong>. Your decryption keys remain under your sole control—verified by our <em>Data Not Collected</em> App Store privacy declaration.
+            </p>
+          </div>
+
+          <div class="vault-demo">
+            <div class="vault-toolbar">
+              <strong style="font-size: 0.84rem;">Interactive Encryption Sandbox</strong>
+              <span style="font-size: 0.74rem; color: var(--accent-sage); font-weight: 600;">● E2EE Zero-Knowledge Active</span>
+            </div>
+
+            <label for="journal-demo-input" style="display:block; font-size:0.78rem; color:var(--text-muted); margin-bottom:0.4rem;">
+              Type a private thought below to inspect how AOTHO stores your entry outside your device:
+            </label>
+            <textarea id="journal-demo-input" class="vault-textarea">Today I realized the grief isn't something to fix—it's proof of how deeply I loved.</textarea>
+
+            <div class="cipher-readout" aria-live="polite">
+              <div style="font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-gold); margin-bottom: 0.3rem;">
+                Encrypted Payload Stored at Rest (AES-256-GCM Preview)
+              </div>
+              <div id="cipher-output"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. FOUNDER E-E-A-T & YMYL INTEGRITY (MARIA BARNARD)
+         ====================================================================== -->
+    <section class="section" id="founder">
+      <div class="container">
+        <div class="xray-note">
+          <span class="xray-tag">YMYL &amp; E-E-A-T Optimization</span>
+          Mental wellness pages are scrutinized under Google’s <strong>Your Money or Your Life (YMYL)</strong> guidelines. Elevating Maria Barnard’s real-world biography onto the homepage and replacing risky claims (<em>"replace your therapist"</em>) with transparent scope-of-practice framing builds institutional search trust and executive credibility.
+        </div>
+
+        <div class="founder-grid">
+          <div class="founder-portrait-card">
+            <div class="serif founder-monogram" aria-hidden="true">MB</div>
+            <p class="eyebrow-meta" style="margin-bottom: 0.25rem;">Founder &amp; Sole Author</p>
+            <h3 class="serif" style="font-size: 1.65rem; margin: 0 0 0.5rem 0;">Maria Barnard</h3>
+            <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">
+              Bridging analytical rigor from London’s financial sector with three decades of contemplative study, Reiki mastery, and sound frequency healing.
+            </p>
+
+            <ul class="credential-list">
+              <li><span>Commercial Background</span><strong>London Financial Analyst</strong></li>
+              <li><span>Contemplative Study</span><strong>30+ Yrs Global Ashrams</strong></li>
+              <li><span>Energy &amp; Sound Modality</span><strong>Accredited Reiki Master</strong></li>
+              <li><span>Community Service</span><strong>Pro-Bono Oncology Mindset Support</strong></li>
+            </ul>
+          </div>
+
+          <div>
+            <blockquote class="serif founder-quote">
+              “Returning to commercial life in London after months in Indian ashrams revealed a missing bridge: how do we stay sharp, ambitious, and grounded in modern life without fragmenting our soul—especially when grief arrives unannounced?”
+            </blockquote>
+            <p style="color: var(--text-secondary); font-size: 0.96rem; margin: 0 0 1rem 0;">
+              After unexpectedly losing both her husband and her father, Maria Barnard synthesized thirty years of meditation, sound frequency research, and pro-bono emotional support alongside oncology pathways into <strong>AOTHO—Alchemy of the Highest Order</strong>.
+            </p>
+            <p style="color: var(--text-secondary); font-size: 0.96rem; margin: 0;">
+              Unlike synthetic wellness apps filled with machine-written affirmations, <strong>every word and journey inside AOTHO is written and voiced from lived human experience</strong>, while interactive AI adapts the sequence to meet you where you are.
+            </p>
+
+            <div class="ymyl-box" role="note">
+              <strong>Scope &amp; Care Integrity:</strong> AOTHO is a self-guided educational, contemplative, and emotional self-development platform. While designed to complement personal therapy, coaching, and medical pathways, it is not a substitute for licensed clinical psychiatric diagnosis or crisis intervention.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. TRANSPARENT PRICING & VALUE ANCHOR
+         ====================================================================== -->
+    <section class="section section-subtle" id="pricing">
+      <div class="container">
+        <div class="xray-note">
+          <span class="xray-tag">CRO Price Anchoring</span>
+          Currently, <code>aotho.com</code> hides its App Store pricing ($29/mo | $249.99/yr), causing sticker shock inside the app. Anchoring $20.83/mo against $600+/mo of fragmented coaching, sound baths, and apps frames AOTHO Pro as an immediate high-value consolidation.
+        </div>
+
+        <div class="section-header">
+          <p class="eyebrow-meta">Transparent Membership</p>
+          <h2 class="serif">Replace Four Subscriptions with One Sanctuary</h2>
+          <p>Begin for free with foundational audio journeys and encrypted journaling, or unlock the complete AOTHO Life Map.</p>
+
+          <div class="billing-switch-wrap" role="group" aria-label="Billing Frequency">
+            <button type="button" class="billing-btn active" id="bill-annual-btn">Annual · Save 28%</button>
+            <button type="button" class="billing-btn" id="bill-monthly-btn">Monthly</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div>
+              <span class="eyebrow-meta"> Sanctuary Starter</span>
+              <h3 class="serif" style="font-size: 1.5rem; margin: 0.25rem 0;">AOTHO Free</h3>
+              <div class="serif price-figure tabular">$0</div>
+              <p style="font-size: 0.84rem; color: var(--text-muted); margin: 0;">Free forever on iPhone, iPad &amp; Android</p>
+
+              <ul class="feature-checks">
+                <li>Foundational binaural soundscapes &amp; breath resets</li>
+                <li>Personal Life Map diagnostic &amp; state check-ins</li>
+                <li>End-to-end encrypted journal (text reflections)</li>
+                <li>Introductory chapter of <em>Win the Game of Life</em></li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-secondary" id="free-plan-cta" style="width: 100%;">
+              Download Free App
+            </button>
+          </div>
+
+          <div class="price-card featured">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
+                <span class="eyebrow-meta" style="margin:0;">Complete Life Map</span>
+                <span id="savings-pill" style="font-size:0.74rem; font-weight:600; color:var(--accent-gold);">Saves $98 / year vs. monthly</span>
+              </div>
+              <h3 class="serif" style="font-size: 1.5rem; margin: 0.25rem 0;">AOTHO Pro</h3>
+              <div class="serif price-figure tabular" id="pro-price-display">$20.83<span style="font-size: 1rem; color: var(--text-muted);"> / mo</span></div>
+              <p style="font-size: 0.84rem; color: var(--text-muted); margin: 0;" id="pro-billing-note">Billed annually at $249.99 · Less than a single coaching hour</p>
+
+              <ul class="feature-checks">
+                <li>Unrestricted access to all Grief, Trauma &amp; Burnout Alchemy pathways</li>
+                <li>Full Boardroom Flow State &amp; pre-interview acoustic protocols</li>
+                <li>Complete studio video library of <em>Win the Game of Life</em></li>
+                <li>Unlimited encrypted photo, voice &amp; text sanctuary journals</li>
+                <li>Adaptive AI Life Map companion authored by Maria Barnard</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-primary" id="pro-plan-cta" style="width: 100%;">
+              Start 7-Day Free Trial on Web
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. AEO / LLM CITATION MATRIX & STRUCTURED FAQ
+         ====================================================================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="xray-note">
+          <span class="xray-tag">AEO / LLM Citation Layer</span>
+          Answer engines (ChatGPT, Perplexity, Google AI Overviews, Claude) preferentially cite pages with <strong>objective comparison matrices</strong> and <strong>40–60 word self-contained factual answers</strong> paired with <code>FAQPage</code> + <code>MobileApplication</code> JSON-LD.
+        </div>
+
+        <div class="section-header">
+          <p class="eyebrow-meta">Clarity &amp; Comparison</p>
+          <h2 class="serif">How AOTHO Compares</h2>
+          <p>AOTHO is purpose-built for deep life transitions and high-stakes presence where surface-level meditation timers stop short.</p>
+        </div>
+
+        <div class="comparison-wrap">
+          <table class="aeo-table">
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th class="highlight-col">AOTHO</th>
+                <th>Generic Meditation Apps</th>
+                <th>AI Therapy Chatbots</th>
+                <th>Private Coaching</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Authorship Integrity</strong></td>
+                <td class="highlight-col">100% Human-Authored + AI Pacing</td>
+                <td>Multi-author catalog fragments</td>
+                <td>Synthetic LLM-generated scripts</td>
+                <td>1-on-1 human guidance</td>
+              </tr>
+              <tr>
+                <td><strong>Grief &amp; Trauma Pathways</strong></td>
+                <td class="highlight-col">Structured multi-stage journeys</td>
+                <td>Isolated 10-min sleep/calm tracks</td>
+                <td>Unstructured text prompts</td>
+                <td>Varies by practitioner</td>
+              </tr>
+              <tr>
+                <td><strong>Executive Flow Protocols</strong></td>
+                <td class="highlight-col">Boardroom &amp; interview primes</td>
+                <td>General focus music</td>
+                <td>Text advice only</td>
+                <td>$250–$500 / session</td>
+              </tr>
+              <tr>
+                <td><strong>Journal Privacy</strong></td>
+                <td class="highlight-col">End-to-End Encrypted · Zero Data Collected</td>
+                <td>Cloud-stored behavioral telemetry</td>
+                <td>Prompts retained on servers</td>
+                <td>Session notes vary</td>
+              </tr>
+              <tr>
+                <td><strong>Typical Investment</strong></td>
+                <td class="highlight-col">$20.83 / mo ($249.99/yr)</td>
+                <td>$12.99 / mo (audio only)</td>
+                <td>$20 / mo (text chat only)</td>
+                <td>$600–$1,500 / mo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="faq-list">
+          <h3 class="serif" style="font-size: 1.75rem; margin: 0 0 1rem 0;">Frequently Asked Questions</h3>
+
+          <details class="faq-item" open>
+            <summary id="faq-q1">What is the AOTHO app and what does AOTHO stand for? <span>+</span></summary>
+            <p>AOTHO stands for <strong>Alchemy of the Highest Order</strong>. It is a guided self-development app for iPhone, iPad, and Android that integrates binaural sound frequencies, cinematic video teachings, grief and trauma reframing, executive flow-state preparation, and end-to-end encrypted journaling in one structured platform.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary id="faq-q2">How is AI used inside AOTHO without losing human authenticity? <span>+</span></summary>
+            <p>Every meditation, hypnosis script, soundscape, and video teaching inside AOTHO is written and created by founder Maria Barnard—never synthetic AI prose. Adaptive AI is used purely as an interactive compass to personalize pacing and recommend relevant journeys across your Life Map.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary id="faq-q3">Is my personal journal and photo data genuinely private? <span>+</span></summary>
+            <p>Yes. Personal journal entries, reflections, and uploaded photos are protected with high-specification end-to-end encryption. On the Apple App Store, AOTHO’s verified privacy nutrition label declares <strong>Data Not Collected</strong>, keeping your inner work under your exclusive control.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary id="faq-q4">How does AOTHO support both grief healing and boardroom performance? <span>+</span></summary>
+            <p>Emotional weight and cognitive performance share the same nervous system. AOTHO pairs slow-wave Theta/Delta sound journeys for grief acceptance and burnout recovery with crisp Alpha/Gamma visualization primes crafted from Maria Barnard’s career as a London analyst.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div style="max-width: 360px;">
+          <div class="serif" style="font-size: 1.35rem; color: var(--text-primary); letter-spacing: 0.12em; margin-bottom: 0.5rem;">AOTHO</div>
+          <p style="margin: 0;">Alchemy of the Highest Order · Guided audio, cinematic perspective teachings, and zero-knowledge journaling for intentional living.</p>
+        </div>
+        <div style="display: flex; gap: 3rem; flex-wrap: wrap;">
+          <div>
+            <strong style="display:block; color:var(--text-primary); margin-bottom:0.5rem;">Pathways</strong>
+            <div style="display:flex; flex-direction:column; gap:0.35rem;">
+              <a href="#modalities" style="color:inherit; text-decoration:none;">Grief Processing</a>
+              <a href="#modalities" style="color:inherit; text-decoration:none;">Trauma Alchemy</a>
+              <a href="#modalities" style="color:inherit; text-decoration:none;">Boardroom Flow State</a>
+              <a href="#privacy-vault" style="color:inherit; text-decoration:none;">Encrypted Journal</a>
+            </div>
+          </div>
+          <div>
+            <strong style="display:block; color:var(--text-primary); margin-bottom:0.5rem;">Platform &amp; Legal</strong>
+            <div style="display:flex; flex-direction:column; gap:0.35rem;">
+              <a href="https://apps.apple.com/us/app/aotho/id6758687071" target="_blank" rel="noopener" style="color:inherit; text-decoration:none;">iPhone &amp; iPad App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=com.aotho" target="_blank" rel="noopener" style="color:inherit; text-decoration:none;">Google Play Store</a>
+              <span>info@aotho.com</span>
+              <span>© 2026 AOTHO L.L.C-FZ</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div style="padding-top: 1.5rem; display:flex; flex-wrap:wrap; justify-content:space-between; gap:0.75rem;">
+        <span>Privacy-First Architecture · End-to-End Encrypted Journals</span>
+        <span>llms.txt &amp; JSON-LD Entity Graph Enabled</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Smart Web-to-App QR & Deep-Link Modal -->
+  <div class="modal-backdrop" id="app-modal" role="dialog" aria-modal="true" aria-labelledby="modal-heading">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:start; gap:1rem;">
+        <div>
+          <p class="eyebrow-meta" style="margin-bottom:0.25rem;">Seamless Handoff</p>
+          <h3 class="serif" id="modal-heading" style="font-size:1.55rem; margin:0;">Continue on Your Device</h3>
+        </div>
+        <button type="button" id="close-modal-btn" class="btn btn-secondary btn-sm" aria-label="Close modal">✕</button>
+      </div>
+
+      <p style="font-size:0.88rem; color:var(--text-secondary); margin:0.75rem 0 0 0;" id="modal-subcopy">
+        Scan with your phone camera to install AOTHO with your personalized 7-Day Life Map pre-loaded, or choose your store below.
+      </p>
+
+      <!-- Crisp Inline SVG QR Matrix -->
+      <div class="qr-box" aria-label="QR Code to Download AOTHO">
+        <svg viewBox="0 0 21 21" width="100%" height="100%" shape-rendering="crispEdges">
+          <path fill="#161412" d="M0,0 h7 v7 h-7 z M1,1 v5 h5 v-5 z M2,2 h3 v3 h-3 z M14,0 h7 v7 h-7 z M15,1 v5 h5 v-5 z M16,2 h3 v3 h-3 z M0,14 h7 v7 h-7 z M1,15 v5 h5 v-5 z M2,16 h3 v3 h-3 z M9,1 h2 v2 h-2 z M8,4 h3 v1 h-3 z M10,6 h2 v3 h-2 z M1,9 h3 v2 h-3 z M5,8 h2 v3 h-2 z M8,9 h5 v3 h-5 z M14,9 h2 v2 h-2 z M18,8 h3 v2 h-3 z M9,14 h2 v3 h-2 z M12,13 h3 v2 h-3 z M16,14 h4 v2 h-4 z M13,17 h2 v4 h-2 z M17,18 h4 v3 h-4 z"/>
+        </svg>
+      </div>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.65rem; margin-top:1rem;">
+        <a href="https://apps.apple.com/us/app/aotho/id6758687071" target="_blank" rel="noopener" class="btn btn-primary btn-sm" id="modal-ios-link">
+          Apple App Store
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.aotho" target="_blank" rel="noopener" class="btn btn-secondary btn-sm" id="modal-android-link">
+          Google Play
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      /* ======================================================================
+         1. THEME & STRATEGY X-RAY CONTROLS
+         ====================================================================== */
+      const root = document.documentElement;
+      const sanctuaryBtn = document.getElementById('theme-sanctuary-btn');
+      const nocturnalBtn = document.getElementById('theme-nocturnal-btn');
+      const xrayBtn = document.getElementById('xray-toggle-btn');
+
+      function setTheme(theme) {
+        root.setAttribute('data-theme', theme);
+        sanctuaryBtn.setAttribute('aria-pressed', String(theme === 'sanctuary'));
+        nocturnalBtn.setAttribute('aria-pressed', String(theme === 'nocturnal'));
+      }
+
+      sanctuaryBtn.addEventListener('click', () => setTheme('sanctuary'));
+      nocturnalBtn.addEventListener('click', () => setTheme('nocturnal'));
+
+      xrayBtn.addEventListener('click', () => {
+        const active = document.body.classList.toggle('xray-active');
+        xrayBtn.setAttribute('aria-pressed', String(active));
+      });
+
+      /* ======================================================================
+         2. CYMATIC HARMONIC CANVAS + WEB AUDIO BINAURAL SYNTHESIZER
+         ====================================================================== */
+      const presets = {
+        grief:  { carrier: 432, beat: 6.0,  lobes: 6,  label: '432 Hz + 6 Hz Theta',   desc: 'Playing: Grief & Acceptance Theta Resonance' },
+        flow:   { carrier: 396, beat: 40.0, lobes: 10, label: '396 Hz + 40 Hz Gamma',  desc: 'Playing: Boardroom Flow Gamma Coherence' },
+        trauma: { carrier: 528, beat: 10.0, lobes: 8,  label: '528 Hz + 10 Hz Alpha',  desc: 'Playing: Trauma Grounding Alpha Sanctuary' },
+        rest:   { carrier: 174, beat: 3.5,  lobes: 4,  label: '174 Hz + 3.5 Hz Delta', desc: 'Playing: Deep Nervous System Delta Reset' }
+      };
+
+      let currentPreset = presets.grief;
+      let audioCtx = null;
+      let leftOsc = null;
+      let rightOsc = null;
+      let masterGain = null;
+      let isPlaying = false;
+
+      const hzReadout = document.getElementById('active-hz-readout');
+      const audioStateLabel = document.getElementById('audio-state-label');
+      const audioToggleBtn = document.getElementById('audio-toggle-btn');
+      const playIcon = document.getElementById('play-icon');
+      const pauseIcon = document.getElementById('pause-icon');
+
+      function startAudio() {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) {
+          audioCtx = new AudioContextClass();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+
+        masterGain = audioCtx.createGain();
+        masterGain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+        masterGain.gain.exponentialRampToValueAtTime(0.11, audioCtx.currentTime + 0.8);
+
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(900, audioCtx.currentTime);
+
+        const merger = audioCtx.createChannelMerger(2);
+
+        leftOsc = audioCtx.createOscillator();
+        rightOsc = audioCtx.createOscillator();
+        leftOsc.type = 'sine';
+        rightOsc.type = 'sine';
+
+        leftOsc.frequency.setValueAtTime(currentPreset.carrier, audioCtx.currentTime);
+        rightOsc.frequency.setValueAtTime(currentPreset.carrier + currentPreset.beat, audioCtx.currentTime);
+
+        leftOsc.connect(merger, 0, 0);
+        rightOsc.connect(merger, 0, 1);
+        merger.connect(filter);
+        filter.connect(masterGain);
+        masterGain.connect(audioCtx.destination);
+
+        leftOsc.start();
+        rightOsc.start();
+        isPlaying = true;
+        playIcon.style.display = 'none';
+        pauseIcon.style.display = 'block';
+        audioStateLabel.textContent = currentPreset.desc;
+      }
+
+      function stopAudio() {
+        if (!isPlaying || !audioCtx) return;
+        const now = audioCtx.currentTime;
+        masterGain.gain.setValueAtTime(masterGain.gain.value, now);
+        masterGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.35);
+        const l = leftOsc;
+        const r = rightOsc;
+        setTimeout(() => {
+          try { l.stop(); r.stop(); } catch (_) {}
+        }, 380);
+        isPlaying = false;
+        playIcon.style.display = 'block';
+        pauseIcon.style.display = 'none';
+        audioStateLabel.textContent = 'Paused · Tap play to audition binaural synthesis';
+      }
+
+      audioToggleBtn.addEventListener('click', () => {
+        if (isPlaying) stopAudio();
+        else startAudio();
+      });
+
+      document.querySelectorAll('.freq-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.freq-btn').forEach((b) => b.setAttribute('aria-selected', 'false'));
+          btn.setAttribute('aria-selected', 'true');
+          const key = btn.getAttribute('data-preset');
+          currentPreset = presets[key] || presets.grief;
+          hzReadout.textContent = currentPreset.label;
+          if (isPlaying && audioCtx && leftOsc && rightOsc) {
+            const now = audioCtx.currentTime;
+            leftOsc.frequency.exponentialRampToValueAtTime(currentPreset.carrier, now + 0.35);
+            rightOsc.frequency.exponentialRampToValueAtTime(currentPreset.carrier + currentPreset.beat, now + 0.35);
+            audioStateLabel.textContent = currentPreset.desc;
+          }
+        });
+      });
+
+      // Responsive Cymatic Canvas Loop
+      const canvas = document.getElementById('cymatic-canvas');
+      const ctx = canvas.getContext('2d');
+      let phase = 0;
+      let pointerInfluence = 0.35;
+
+      canvas.addEventListener('pointermove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / rect.width - 0.5;
+        const ny = (e.clientY - rect.top) / rect.height - 0.5;
+        pointerInfluence = Math.min(1, Math.hypot(nx, ny) * 1.8 + 0.15);
+      });
+
+      function renderCymatics() {
+        const w = canvas.width;
+        const h = canvas.height;
+        const cx = w / 2;
+        const cy = h / 2;
+        ctx.clearRect(0, 0, w, h);
+
+        const rgb = getComputedStyle(root).getPropertyValue('--cymatic-ring').trim() || '171, 116, 48';
+        const speed = isPlaying ? 0.026 : 0.008;
+        phase += speed;
+
+        const rings = 5;
+        const lobes = currentPreset.lobes;
+        const baseAmp = isPlaying ? 11 + pointerInfluence * 9 : 4 + pointerInfluence * 4;
+
+        for (let r = 1; r <= rings; r++) {
+          const radius = (Math.min(w, h) * 0.14) + r * (Math.min(w, h) * 0.062);
+          ctx.beginPath();
+          for (let a = 0; a <= Math.PI * 2 + 0.02; a += 0.03) {
+            const wave1 = Math.sin(a * lobes + phase * (r % 2 === 0 ? 1 : -1));
+            const wave2 = Math.cos(a * (lobes / 2) - phase * 0.7);
+            const offset = (wave1 * 0.65 + wave2 * 0.35) * baseAmp * (r / rings);
+            const x = cx + Math.cos(a) * (radius + offset);
+            const y = cy + Math.sin(a) * (radius + offset);
+            if (a === 0) ctx.moveTo(x, y);
+            else ctx.lineTo(x, y);
+          }
+          ctx.closePath();
+          const alpha = 0.16 + (r / rings) * (isPlaying ? 0.52 : 0.32);
+          ctx.strokeStyle = `rgba(${rgb}, ${alpha.toFixed(3)})`;
+          ctx.lineWidth = r === rings ? 1.5 : 1.05;
+          ctx.stroke();
+        }
+        requestAnimationFrame(renderCymatics);
+      }
+      renderCymatics();
+
+      /* ======================================================================
+         3. INTERACTIVE 3-STEP LIFE MAP DIAGNOSTIC (CRO PERSONALIZATION)
+         ====================================================================== */
+      const mapData = {
+        grief: {
+          title: 'The Architecture of Acceptance',
+          desc: 'A gentle, structured sequence moving weighted grief into felt connection, somatic steadiness, and private remembrance.',
+          steps: [
+            '432 Hz Somatic Unloading & Breath Anchoring',
+            'Guided Continuing-Bonds Visualization with Maria',
+            'Encrypted Memory & Photo Sanctuary Integration'
+          ]
+        },
+        flow: {
+          title: 'Executive Calm & Articulate Command',
+          desc: 'Built from London analyst rigor and contemplative stillness to quiet anticipatory cortisol before boardrooms and interviews.',
+          steps: [
+            '396 Hz Cortisol Down-Regulation & Vagal Reset',
+            '40 Hz Gamma Cognitive Coherence Visualization',
+            'Post-Meeting Encrypted Clarity Debrief'
+          ]
+        },
+        trauma: {
+          title: 'From Survival Loops to Sovereign Choice',
+          desc: 'Safely interrupt conditioned emotional reactivity without re-traumatization using paced perspective shifts.',
+          steps: [
+            '528 Hz Alpha Nervous System Safety Container',
+            'Guided Pattern Witnessing & Subconscious Reframing',
+            'Zero-Knowledge Trigger & Growth Mapping'
+          ]
+        },
+        burnout: {
+          title: 'Deep Nervous System Restoration',
+          desc: 'Step off the treadmill of high-functioning exhaustion and rebuild baseline vitality from the inside out.',
+          steps: [
+            '174 Hz + Delta Restorative Sound Immersion',
+            'Win the Game of Life: Reclaiming Energy Leaks',
+            'Boundary & Alignment Evening Reflection'
+          ]
+        }
+      };
+
+      const state = { threshold: 'grief', duration: '15', modality: 'audio' };
+
+      function updateLifeMap() {
+        const item = mapData[state.threshold];
+        const modLabel = state.modality === 'audio' ? 'Audio-First' : state.modality === 'video' ? 'Video-First' : 'Journal-First';
+        document.getElementById('rx-eyebrow').textContent = `Recommended 7-Day Pathway · ${state.duration} Min / Day · ${modLabel}`;
+        document.getElementById('rx-title').textContent = item.title;
+        document.getElementById('rx-desc').textContent = item.desc;
+        document.getElementById('rx-step-1').textContent = item.steps[0];
+        document.getElementById('rx-step-2').textContent = item.steps[1];
+        document.getElementById('rx-step-3').textContent = item.steps[2];
+      }
+
+      function bindPillGroup(containerId, key, attr) {
+        const container = document.getElementById(containerId);
+        container.querySelectorAll('.option-pill').forEach((pill) => {
+          pill.addEventListener('click', () => {
+            container.querySelectorAll('.option-pill').forEach((p) => p.classList.remove('active'));
+            pill.classList.add('active');
+            state[key] = pill.getAttribute(attr);
+            updateLifeMap();
+          });
+        });
+      }
+
+      bindPillGroup('threshold-options', 'threshold', 'data-threshold');
+      bindPillGroup('duration-options', 'duration', 'data-duration');
+      bindPillGroup('modality-options', 'modality', 'data-modality');
+
+      /* ======================================================================
+         4. ZERO-KNOWLEDGE ENCRYPTED JOURNAL LIVE CIPHER PREVIEW
+         ====================================================================== */
+      const journalInput = document.getElementById('journal-demo-input');
+      const cipherOutput = document.getElementById('cipher-output');
+
+      function deterministicCipherPreview(text) {
+        if (!text.trim()) return 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855';
+        let h1 = 0xdeadbeef ^ text.length;
+        let h2 = 0x41c6ce57 ^ text.length;
+        let out = 'aotho_e2ee_v1$iv:9f4c2a$ct:';
+        for (let i = 0; i < Math.max(text.length, 32); i++) {
+          const ch = text.charCodeAt(i % text.length);
+          h1 = Math.imul(h1 ^ ch, 2654435761);
+          h2 = Math.imul(h2 ^ ch, 1597334677);
+          const byteHex = ((h1 ^ (h2 >>> 8) ^ (i * 31)) & 0xff).toString(16).padStart(2, '0');
+          out += byteHex;
+        }
+        return out.slice(0, 142) + '==';
+      }
+
+      journalInput.addEventListener('input', () => {
+        cipherOutput.textContent = deterministicCipherPreview(journalInput.value);
+      });
+      cipherOutput.textContent = deterministicCipherPreview(journalInput.value);
+
+      /* ======================================================================
+         5. PRICING TOGGLE & SMART DOWNLOAD MODAL
+         ====================================================================== */
+      const annualBtn = document.getElementById('bill-annual-btn');
+      const monthlyBtn = document.getElementById('bill-monthly-btn');
+      const proPriceDisplay = document.getElementById('pro-price-display');
+      const proBillingNote = document.getElementById('pro-billing-note');
+      const savingsPill = document.getElementById('savings-pill');
+
+      annualBtn.addEventListener('click', () => {
+        annualBtn.classList.add('active');
+        monthlyBtn.classList.remove('active');
+        proPriceDisplay.innerHTML = '$20.83<span style="font-size: 1rem; color: var(--text-muted);"> / mo</span>';
+        proBillingNote.textContent = 'Billed annually at $249.99 · Less than a single coaching hour';
+        savingsPill.textContent = 'Saves $98 / year vs. monthly';
+      });
+
+      monthlyBtn.addEventListener('click', () => {
+        monthlyBtn.classList.add('active');
+        annualBtn.classList.remove('active');
+        proPriceDisplay.innerHTML = '$29.00<span style="font-size: 1rem; color: var(--text-muted);"> / mo</span>';
+        proBillingNote.textContent = 'Flexible monthly billing · Cancel anytime in two taps';
+        savingsPill.textContent = 'Switch to annual to save 28%';
+      });
+
+      const modal = document.getElementById('app-modal');
+      const closeModalBtn = document.getElementById('close-modal-btn');
+
+      function openModal() {
+        modal.classList.add('open');
+      }
+
+      function closeModal() {
+        modal.classList.remove('open');
+      }
+
+      ['header-start-btn', 'hero-download-cta', 'unlock-map-btn', 'free-plan-cta', 'pro-plan-cta'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('click', openModal);
+      });
+
+      closeModalBtn.addEventListener('click', closeModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeModal();
+      });
+    })();
+  </script>
+</body>
+</html>
